@@ -1,0 +1,9 @@
+# Environment variables — NEVER push this
+.env
+
+# Dependencies — no need to push, npm install handles it
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
